@@ -22,7 +22,7 @@ bash <(curl -Ls https://raw.githubusercontent.com/qq48674431/s-ui-web/main/insta
 | 面板路径 | /app/ |
 | 订阅端口 | 2096 |
 | 订阅路径 | /sub/ |
-| 用户名/密码 | admin (首次安装会生成随机凭据) |
+| 用户名/密码 | admin / admin |
 
 ## 常用命令
 

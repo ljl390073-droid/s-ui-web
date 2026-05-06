@@ -114,14 +114,11 @@ config_after_install() {
         fi
     else
         if [[ ! -f "${INSTALL_DIR}/db/s-ui.db" ]]; then
-            local rand_user=$(head -c 6 /dev/urandom | base64)
-            local rand_pass=$(head -c 6 /dev/urandom | base64)
             echo ""
-            warn "首次安装，已生成随机登录凭据:"
-            echo -e "  ${GREEN}用户名: ${rand_user}${NC}"
-            echo -e "  ${GREEN}密  码: ${rand_pass}${NC}"
-            echo -e "  ${RED}忘记凭据可运行 s-ui 命令查看${NC}"
-            ${INSTALL_DIR}/sui admin -username "${rand_user}" -password "${rand_pass}"
+            info "首次安装，使用默认登录凭据:"
+            echo -e "  ${GREEN}用户名: admin${NC}"
+            echo -e "  ${GREEN}密  码: admin${NC}"
+            ${INSTALL_DIR}/sui admin -username "admin" -password "admin"
         else
             info "升级模式，保留原有配置"
         fi
